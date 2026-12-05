@@ -1,0 +1,114 @@
+/* =======================
+   TOP BAR
+======================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 24px;
+  border-bottom: 1px solid #ddd;
+  background: #ffffff;
+}
+
+/* LOGOS */
+.logos {
+  display: flex;
+  align-items: center;
+}
+
+.logos img {
+  height: 56px;              /* 🔥 INCREASED SIZE */
+  margin-right: 16px;
+  object-fit: contain;
+}
+
+/* RIGHT SIDE ACTIONS */
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: #7bc043;
+  color: #ffffff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background: #689f38;
+}
+
+/* =======================
+   MAIN NAV BAR
+======================= */
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  padding: 14px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #2f6b3f;
+}
+
+.main-nav a:hover {
+  color: #7bc043;
+}
+
+/* =======================
+   ADMIN BADGE / BUTTON
+======================= */
+.admin-link {
+  position: relative;
+  font-weight: 600;
+}
+
+.admin-badge {
+  background: #c62828;
+  color: #ffffff !important;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* =======================
+   LOGOUT BUTTON
+======================= */
+.logout-btn {
+  background: #c62828;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #a61b1b;
+}
+
+/* =======================
+   MOBILE RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+  .logos img {
+    height: 44px;          /* smaller on mobile */
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}

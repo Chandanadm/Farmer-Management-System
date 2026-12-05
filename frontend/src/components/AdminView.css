@@ -1,0 +1,105 @@
+.admin-container {
+  padding: 20px;
+  background: #f4f7fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.filter-bar input,
+.filter-bar select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.data-table th {
+  background: #1976d2;
+  color: white;
+  padding: 10px;
+}
+
+.data-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.arrow {
+  cursor: pointer;
+}
+
+.action-btns button {
+  padding: 3px 6px;
+  font-size: 11px;
+  margin: 2px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.approve { background: #22c55e; color: white; }
+.reject { background: #ef4444; color: white; }
+.delete { background: #6b7280; color: white; }
+
+.badge {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge.pending { background: #fde68a; }
+.badge.approved { background: #bbf7d0; }
+.badge.rejected { background: #fecaca; }
+
+.details-row td {
+  background: #eef4ff;
+  padding: 0;
+}
+
+.details-card {
+  margin: 12px;
+  padding: 14px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+}
+
+.details-card h3 {
+  margin: 12px 0 6px;
+  font-size: 15px;
+  color: #1e3a8a;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+.details-table td,
+.details-table th {
+  border: 1px solid #c7d2fe;
+  padding: 6px 8px;
+}
+
+.details-table th {
+  background: #e0e7ff;
+}
+
+.details-table.compact td:first-child {
+  width: 30%;
+  font-weight: 600;
+}

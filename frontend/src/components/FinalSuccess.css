@@ -1,0 +1,113 @@
+/* PAGE BACKGROUND */
+.final-container {
+  max-width: 850px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* HEADER */
+.final-container h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #2e7d32;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.final-container h2::before {
+  content: "✔";
+  background: #2e7d32;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+/* FARMER INFO */
+.farmer-info {
+  background: #f1f8e9;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.farmer-info p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.farmer-info b {
+  color: #1b5e20;
+}
+
+/* SECTION BOX */
+.section-box {
+  margin-bottom: 22px;
+}
+
+.section-box h3 {
+  font-size: 18px;
+  color: #1b5e20;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.section-box li {
+  background: #fafafa;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  border-left: 5px solid #4caf50;
+  font-size: 14px;
+}
+
+/* NO DATA */
+.no-data {
+  color: #777;
+  font-style: italic;
+  margin-left: 10px;
+}
+
+/* BUTTON */
+.final-actions {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.final-actions button {
+  padding: 10px 22px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.final-actions button:hover {
+  background: #1b5e20;
+}
+
+
+.qr-section {
+  margin: 15px 0;
+  text-align: center;
+}
+
+.qr-section p {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
